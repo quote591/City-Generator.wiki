@@ -1,1 +1,1 @@
-Test sidebar
+Renderer
