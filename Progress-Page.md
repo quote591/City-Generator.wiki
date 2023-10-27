@@ -10,3 +10,17 @@ Skybox has been added which makes the scene look a lot better.
 
 ![image](https://github.com/Quote121/City-Generator/assets/51723488/e1333654-9fff-40ff-bf8e-faec8640da89)
 Using perlin noise generator and 3 different building models this is what can be created. There are about 2200 building and 100 trees. Frame rate is stuttering a bit. This isn't a concern as density is very high and we can make a realistic scene with this amount of assets.
+
+27/10/23
+Caching implemented. Running against v1.0_mvp and current commit (f5de6cfa43c23536d4b4e660aef342167c434714)
+![image](https://github.com/Quote121/City-Generator/assets/51723488/aae5bc1c-de60-47eb-83ce-73528a2ffb38)
+![image](https://github.com/Quote121/City-Generator/assets/51723488/3eb6eb6a-d040-472d-873c-1b6147cbcdf8)
+
+The performance is drastic. A 10+ fold increase in this scenario. With about 150 assets.
+In this scenario we have around 2500+ assets. 
+
+![image](https://github.com/Quote121/City-Generator/assets/51723488/61e1a8bb-d063-41cc-ae5c-71d578264a75)
+![image](https://github.com/Quote121/City-Generator/assets/51723488/650d2311-8308-49a0-a8ee-7afff398076d)
+
+First at around 35fps. Second (with cache) sits at 60 fps.
+The benefits are grand. Quick load time, higher frame rate and lower memory usage. 
