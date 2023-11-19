@@ -30,4 +30,5 @@ The benefits are grand. Quick load time, higher frame rate and lower memory usag
 Point lights added. ImGui over-hall
 
 ![image](https://github.com/Quote121/City-Generator/assets/51723488/b1372c66-06be-4f21-94db-a806d4a45685)
+![image](https://github.com/Quote121/City-Generator/assets/51723488/a5c8053a-0a80-44c6-9168-22027c58e5bb)
 
