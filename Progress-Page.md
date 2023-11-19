@@ -25,3 +25,9 @@ In this scenario we have around 2500+ assets.
 
 First at around 35fps. Second (with cache) sits at 60 fps.
 The benefits are grand. Quick load time, higher frame rate and lower memory usage. 
+
+## 19/11/23
+Point lights added. ImGui over-hall
+
+![image](https://github.com/Quote121/City-Generator/assets/51723488/b1372c66-06be-4f21-94db-a806d4a45685)
+
