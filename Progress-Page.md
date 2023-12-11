@@ -33,3 +33,10 @@ Point lights added. ImGui over-hall
 ![image](https://github.com/Quote121/City-Generator/assets/51723488/a5c8053a-0a80-44c6-9168-22027c58e5bb)
 ![Screenshot from 2023-11-23 13-06-08](https://github.com/Quote121/City-Generator/assets/51723488/66782271-b4ad-4154-bb77-bf771e48fdb3)
 
+## 11/12/23
+First look at the road generation (WIP)
+![image](https://github.com/Quote121/City-Generator/assets/51723488/4e3a5136-d00f-4ed2-b336-07a53397cf75)
+
+This image demo straights the ability to divide the road in to a set number of polygons and that you can give it arbitrary positions and 
+height.
+The smaller lines indicate where vertexes will be on the mesh strip.
