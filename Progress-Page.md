@@ -40,3 +40,9 @@ First look at the road generation (WIP)
 This image demo straights the ability to divide the road in to a set number of polygons and that you can give it arbitrary positions and 
 height.
 The smaller lines indicate where vertexes will be on the mesh strip.
+
+## 12/12/23
+Road mesh has been implemented
+![image](https://github.com/Quote121/City-Generator/assets/51723488/cb327469-6b11-4c75-99c3-3103c2342da0)
+
+later versions will hopefully round the edge off so that we can connect them together
