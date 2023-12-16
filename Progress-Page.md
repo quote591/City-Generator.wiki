@@ -46,3 +46,8 @@ Road mesh has been implemented
 ![image](https://github.com/Quote121/City-Generator/assets/51723488/cb327469-6b11-4c75-99c3-3103c2342da0)
 
 later versions will hopefully round the edge off so that we can connect them together
+
+## 14/12/23
+Rounded edges first version
+![Screenshot from 2023-12-14 01-08-15](https://github.com/Quote121/City-Generator/assets/51723488/733ba42e-6a84-4510-992c-28a0c0679dff)
+
