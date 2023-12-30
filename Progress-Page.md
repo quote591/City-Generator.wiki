@@ -51,3 +51,7 @@ later versions will hopefully round the edge off so that we can connect them tog
 Rounded edges first version
 ![Screenshot from 2023-12-14 01-08-15](https://github.com/Quote121/City-Generator/assets/51723488/733ba42e-6a84-4510-992c-28a0c0679dff)
 
+## 30/12/23
+Road finished, without shading and textures
+![image](https://github.com/Quote121/City-Generator/assets/51723488/78712ff7-b515-4795-878f-20c129952ae5)
+
