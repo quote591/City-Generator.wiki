@@ -58,3 +58,6 @@ Road finished, without shading and textures
 ## 03/01/24
 Road now has lighting
 ![image](https://github.com/Quote121/City-Generator/assets/51723488/4802c2fa-a445-4f9e-822c-7ff0f3c59198)
+
+Lighting bugs fixed Roads now look good under lighting
+![image](https://github.com/Quote121/City-Generator/assets/51723488/498d2baf-b4bd-43cc-9d27-f48e31c38607)
