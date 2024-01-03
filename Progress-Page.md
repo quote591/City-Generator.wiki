@@ -55,3 +55,6 @@ Rounded edges first version
 Road finished, without shading and textures
 ![image](https://github.com/Quote121/City-Generator/assets/51723488/78712ff7-b515-4795-878f-20c129952ae5)
 
+## 03/01/24
+Road now has lighting
+![image](https://github.com/Quote121/City-Generator/assets/51723488/4802c2fa-a445-4f9e-822c-7ff0f3c59198)
