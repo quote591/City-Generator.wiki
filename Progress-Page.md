@@ -61,3 +61,13 @@ Road now has lighting
 
 Lighting bugs fixed Roads now look good under lighting
 ![image](https://github.com/Quote121/City-Generator/assets/51723488/498d2baf-b4bd-43cc-9d27-f48e31c38607)
+
+## 31/01/24
+Road generation with L-systems
+![image](https://github.com/Quote121/City-Generator/assets/51723488/3ba95dd2-8c1e-4919-b124-d34928f402b5)
+
+Using a grammar I can generate any set of roads, all end nodes are tracked, angles and length can be changed which will allow for realistic looking generation
+
+![image](https://github.com/Quote121/City-Generator/assets/51723488/59d134a1-6eca-4c1f-8afc-b6f5bba46dbe)
+
+Easy to add new grammar rules
