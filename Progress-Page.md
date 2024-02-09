@@ -71,3 +71,8 @@ Using a grammar I can generate any set of roads, all end nodes are tracked, angl
 ![image](https://github.com/Quote121/City-Generator/assets/51723488/59d134a1-6eca-4c1f-8afc-b6f5bba46dbe)
 
 Easy to add new grammar rules
+
+## 9/02/24
+![image](https://github.com/Quote121/City-Generator/assets/51723488/03e79694-042e-4106-9bd3-f5d83722678b)
+
+Road end node generation has been improved to deal with floating point arithmetic errors. This is a iteration 4, red roads indicate generated from end nodes
