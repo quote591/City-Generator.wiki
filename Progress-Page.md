@@ -76,3 +76,8 @@ Easy to add new grammar rules
 ![image](https://github.com/Quote121/City-Generator/assets/51723488/03e79694-042e-4106-9bd3-f5d83722678b)
 
 Road end node generation has been improved to deal with floating point arithmetic errors. This is a iteration 4, red roads indicate generated from end nodes
+
+## 12/02/24
+![image](https://github.com/Quote121/City-Generator/assets/51723488/674c6c61-e06b-451c-9f52-32a6c27423cb)
+
+After learning RenderDoc debugging is now a lot faster and have started the creation of zones, here is a visual of where those areas are. Splitting those areas into cells and determining where areas are free for buildings to go will be the next section.
