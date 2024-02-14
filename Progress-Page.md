@@ -82,7 +82,7 @@ Road end node generation has been improved to deal with floating point arithmeti
 
 After learning RenderDoc debugging is now a lot faster and have started the creation of zones, here is a visual of where those areas are. Splitting those areas into cells and determining where areas are free for buildings to go will be the next section.
 
-##14/02/24
+## 14/02/24
 ![image](https://github.com/Quote121/City-Generator/assets/51723488/2ea1c2b7-7392-42ce-9033-514969d1178e)
 
 Now I can determine which zones are being crossed by a road and remove them from the pool of zones that can be considered for an asset to be put in.
