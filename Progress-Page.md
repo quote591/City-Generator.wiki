@@ -86,4 +86,4 @@ After learning RenderDoc debugging is now a lot faster and have started the crea
 ![image](https://github.com/Quote121/City-Generator/assets/51723488/2ea1c2b7-7392-42ce-9033-514969d1178e)
 
 Now I can determine which zones are being crossed by a road and remove them from the pool of zones that can be considered for an asset to be put in.
-Red zones indicate that they are being overlapped by a road.
+Red zones indicate that they are being overlapped by a road. This uses the SAT (Separating Axis Theorem) to determine collision.
