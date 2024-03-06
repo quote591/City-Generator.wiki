@@ -87,3 +87,22 @@ After learning RenderDoc debugging is now a lot faster and have started the crea
 
 Now I can determine which zones are being crossed by a road and remove them from the pool of zones that can be considered for an asset to be put in.
 Red zones indicate that they are being overlapped by a road. This uses the SAT (Separating Axis Theorem) to determine collision.
+
+## 2/03/24
+![Screenshot from 2024-03-02 20-20-11](https://github.com/Quote121/City-Generator/assets/51723488/6e1cbecd-4696-4cbd-a1ca-127585aaee26)
+
+First buildings generated adjacent to the roads
+
+## 4/03/24
+![Screenshot from 2024-03-04 13-22-56](https://github.com/Quote121/City-Generator/assets/51723488/60e47932-f070-4a34-9ae5-1b49ca2e9483)
+
+Building placement errors fixed, buildings are now instance rendered.
+
+## 6/03/24
+![Screenshot from 2024-03-06 15-48-08](https://github.com/Quote121/City-Generator/assets/51723488/e2fd7959-bbd9-4fd0-8f45-e763fd8b459a)
+![image](https://github.com/Quote121/City-Generator/assets/51723488/766ece0c-09bb-47f3-8870-df388bfd06ba)
+![image](https://github.com/Quote121/City-Generator/assets/51723488/0efc334f-619c-4dd9-a15e-ed0abe4ade2d)
+
+
+New assets and collision detection to remove overlapping buildings.
+A few lights added too to see what a night scene could look like
