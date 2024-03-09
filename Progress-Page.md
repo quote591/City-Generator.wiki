@@ -111,3 +111,7 @@ A few lights added too to see what a night scene could look like
 ![image](https://github.com/Quote121/City-Generator/assets/51723488/bbb145a7-c28d-46a3-b09d-036dd7859dd4)
 
 Randomness is being tested, can repeat the generated roads with the given seed.
+
+![image](https://github.com/Quote121/City-Generator/assets/51723488/4415f799-8099-4adf-bcd3-98a13b5d03db)
+
+First generation with randomness and highways linking the cities together.
