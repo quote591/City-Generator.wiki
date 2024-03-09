@@ -106,3 +106,8 @@ Building placement errors fixed, buildings are now instance rendered.
 
 New assets and collision detection to remove overlapping buildings.
 A few lights added too to see what a night scene could look like
+
+## 9/03/24
+![image](https://github.com/Quote121/City-Generator/assets/51723488/bbb145a7-c28d-46a3-b09d-036dd7859dd4)
+
+Randomness is being tested, can repeat the generated roads with the given seed.
