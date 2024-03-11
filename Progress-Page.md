@@ -128,3 +128,8 @@ Randomness is being tested, can repeat the generated roads with the given seed.
 ![image](https://github.com/Quote121/City-Generator/assets/51723488/4415f799-8099-4adf-bcd3-98a13b5d03db)
 
 First generation with randomness and highways linking the cities together.
+
+## 11/03/24
+![image](https://github.com/Quote121/City-Generator/assets/51723488/73d46ae1-5035-4c9b-a62c-2ed95f615e79)
+
+Can test if a ray from the cursor goes through a OBB. This is the basis to our selection algorithm
