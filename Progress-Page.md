@@ -133,3 +133,10 @@ First generation with randomness and highways linking the cities together.
 ![image](https://github.com/Quote121/City-Generator/assets/51723488/73d46ae1-5035-4c9b-a62c-2ed95f615e79)
 
 Can test if a ray from the cursor goes through a OBB. This is the basis to our selection algorithm
+
+## 14/03/24
+![image](https://github.com/Quote121/City-Generator/assets/51723488/9b6dc7c3-f289-423e-9ceb-6ed8b780cf79)
+![image](https://github.com/Quote121/City-Generator/assets/51723488/77a3db86-0d74-4f36-a094-318817e783ef)
+
+
+Instance renderer optimisations, getting 100+ FPS with 15000 assets and 8000 roads.
