@@ -140,3 +140,12 @@ Can test if a ray from the cursor goes through a OBB. This is the basis to our s
 
 
 Instance renderer optimisations, getting 100+ FPS with 15000 assets and 8000 roads.
+
+## 15/03/24
+![image](https://github.com/Quote121/City-Generator/assets/51723488/8796aee3-ad9e-414a-93c6-18ff94941863)
+
+Runtime selection puts bounding boxes around whatever it hits.
+
+![image](https://github.com/Quote121/City-Generator/assets/51723488/3a183210-a5e2-41ec-8cd5-a275827b6e9a)
+
+Skybox selection menu
