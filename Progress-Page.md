@@ -149,3 +149,8 @@ Runtime selection puts bounding boxes around whatever it hits.
 ![image](https://github.com/Quote121/City-Generator/assets/51723488/3a183210-a5e2-41ec-8cd5-a275827b6e9a)
 
 Skybox selection menu
+
+## 19/03/24
+![image](https://github.com/Quote121/City-Generator/assets/51723488/6a33e560-0619-4dfc-80e6-49ad2b6d5ba8)
+
+Building heights based on density
