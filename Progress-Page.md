@@ -158,3 +158,7 @@ Building heights based on density
 ![image](https://github.com/Quote121/City-Generator/assets/51723488/54d3557e-0c9d-49af-90cf-7e765c2c21d4)
 
 Skyboxes have corresponding lightings now too
+
+![image](https://github.com/Quote121/City-Generator/assets/51723488/388a2df2-4edc-424d-a649-d7121aa82a39)
+
+Added sprites to the highways
