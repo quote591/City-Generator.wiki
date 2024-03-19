@@ -154,3 +154,7 @@ Skybox selection menu
 ![image](https://github.com/Quote121/City-Generator/assets/51723488/6a33e560-0619-4dfc-80e6-49ad2b6d5ba8)
 
 Building heights based on density
+
+![image](https://github.com/Quote121/City-Generator/assets/51723488/54d3557e-0c9d-49af-90cf-7e765c2c21d4)
+
+Skyboxes have corresponding lightings now too
